@@ -3,8 +3,8 @@ Blogs/Vlogs/Youtube/Livres qui ont a voir avec le sujet :
 
 
 ### Vlogs
-* [LiveOverFlow]<https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w>
-* [MalwareTech vlog<https://www.youtube.com/c/MalwareTechBlog/videos>
+* [LiveOverFlow](https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w)
+* [MalwareTech vlog](https://www.youtube.com/c/MalwareTechBlog/videos)
 
 ### Blogs/Articles
 
