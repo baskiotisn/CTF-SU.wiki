@@ -11,5 +11,7 @@ Blogs/Vlogs/Youtube/Livres qui ont a voir avec le sujet :
 * <https://www.corelan.be/> Team corelan, beaucoup d'exploits expliqués.
 * <https://beta.hackndo.com/>
 * <https://www.malwaretech.com/>
+* <https://www.megabeets.net/>
+
 ### Livres
 * [The hacker and the state](https://www.goodreads.com/book/show/51589806-the-hacker-and-the-state) 
