@@ -1,5 +1,7 @@
 Dans cette catégorie, tout ce qui est tutos/cours/collections d'article expliquant des techniques.
 
+## Tutos
+* <https://www.youtube.com/watch?v=xDyLy0zLV7s> Tuto Ghidra
 
 ## Training
 * <https://opensecuritytraining.info/> de tout
