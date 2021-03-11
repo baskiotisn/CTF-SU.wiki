@@ -22,6 +22,7 @@
  
 ## Editeur Hexa (il y en a plein)
 * ghex (sous linux, gnome)
+* [imhex](https://github.com/WerWolv/ImHex) Editeur très avancé
 * xxd (linux, terminal)
 * [HxD](https://mh-nexus.de/en/hxd/) windows
 * [Hexinator](https://hexinator.com/) windows
@@ -39,3 +40,10 @@
 
 ### JavaScript
 * [JSdetox](https://github.com/svent/jsdetox) malware analysis et deobfusquation
+
+### Wifi
+* [lazy script](https://github.com/arismelachroinos/lscript) collection d'outils pour la pénétration wifi
+
+### Password 
+* [hashcat](https://hashcat.net/hashcat/) password cracker
+
