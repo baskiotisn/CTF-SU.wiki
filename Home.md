@@ -6,7 +6,9 @@ Un genre de compétition de (sécurité) informatique où l'objectif est génér
 
 # [[Tutoriels|Tutoriels]]
 
-# [[Utilitaires|Tools]]
+# [[Tools|Tools]]
+
+#[[Ressources|Ressources]]
 
 # [[Site de CTFs |CTFList]]
 
