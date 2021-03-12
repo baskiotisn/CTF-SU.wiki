@@ -27,7 +27,7 @@ Les deux fenêtres principales sont très importantes :
  . "Listing" vous permet de voir le code assembleur ainsi que les données collectées lors de l'analyse
  . "Decompile" affiche les code décompilé dans un langage cousin du C et rends l'interprétation du code bien plus aisée
 
-Il vous suffit de double cliquer sur n'importe quel code assembleur d'une fonction dans la fenêtre "Listing" pour que sa version décompilée soit affichée dans la fenêtre "Decompile"
+Il vous suffit de double cliquer sur n'importe quel code assembleur d'une fonction dans la fenêtre "Listing" pour que sa version décompilée soit affichée dans la fenêtre "Decompile".
 
 ## Les fonctionnalités de base
 
