@@ -7,7 +7,7 @@ GHIDRA est un ensemble d'outils développés par la NSA dédiés à la rétro-in
 
 ## Installation 
 
-Il suffit de se rendre ici, télécharger l'archive et la décompresser la ou vous souhaitez l'installer.
+Il suffit de se rendre [[ici|https://ghidra-sre.org/]], télécharger l'archive et la décompresser la ou vous souhaitez l'installer.
 A l’intérieur de l'archive se trouvent 2 scripts un `ghidraRun` pour lancer GHIDRA sur un système UNIX et `ghidraRun.bat` pour Windows.
 GHIDRA nécessite l'installation préalable de JAVA.
 
