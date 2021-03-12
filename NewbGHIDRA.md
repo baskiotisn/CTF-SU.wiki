@@ -1,5 +1,5 @@
 
-Tout comme vous je participe aux CTFs et pendant la dernière semaine j'ai passé un temps peu raisonnable en vu du nombres de partiels sur GHIDRA, dans ce guide je vais essayer de vous partager ce que j'ai appris.
+Tout comme vous je participe aux CTFs. Et pendant la dernière semaine j'ai passé un temps peu raisonnable en vu du nombres de partiels, sur GHIDRA, dans ce guide je vais essayer de vous partager ce que j'ai appris.
 
 ## A propos
 
