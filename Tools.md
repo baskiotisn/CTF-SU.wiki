@@ -17,6 +17,7 @@
 * [Snowman](https://derevenets.com/)
 * [Retargetable Decompiler](https://retdec.com/)
 * [FernFlower](https://github.com/fesh0r/fernflower) (pour java)
+* [jadx](https://github.com/skylot/jadx) dex à java décompiler
 * [ILSpy](https://github.com/icsharpcode/ILSpy) (pour .NET)
 * [uncompyle](https://pypi.org/project/uncompyle6/) (pour python bytecode)
  
@@ -47,3 +48,5 @@
 ### Password 
 * [hashcat](https://hashcat.net/hashcat/) password cracker
 
+### Forensics
+* [autopsy](https://www.autopsy.com/) pour l'analyse d'image disque
